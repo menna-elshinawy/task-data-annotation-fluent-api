@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\task-data-annotation-fluent-api\\student system\\student system\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8DFAE846-6236-988B-7230-E62014AF4C20}|student system\\student system.csproj|d:\\task-data-annotation-fluent-api\\student system\\student system\\student system\\data\\applicationdbcontext .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DFAE846-6236-988B-7230-E62014AF4C20}|student system\\student system.csproj|solutionrelative:student system\\data\\applicationdbcontext .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DFAE846-6236-988B-7230-E62014AF4C20}|student system\\student system.csproj|d:\\task-data-annotation-fluent-api\\student system\\student system\\student system\\modals\\studentcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DFAE846-6236-988B-7230-E62014AF4C20}|student system\\student system.csproj|solutionrelative:student system\\modals\\studentcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DFAE846-6236-988B-7230-E62014AF4C20}|student system\\student system.csproj|d:\\task-data-annotation-fluent-api\\student system\\student system\\student system\\modals\\students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DFAE846-6236-988B-7230-E62014AF4C20}|student system\\student system.csproj|solutionrelative:student system\\modals\\students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DFAE846-6236-988B-7230-E62014AF4C20}|student system\\student system.csproj|d:\\task-data-annotation-fluent-api\\student system\\student system\\student system\\modals\\homework.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DFAE846-6236-988B-7230-E62014AF4C20}|student system\\student system.csproj|solutionrelative:student system\\modals\\homework.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DFAE846-6236-988B-7230-E62014AF4C20}|student system\\student system.csproj|d:\\task-data-annotation-fluent-api\\student system\\student system\\student system\\modals\\resource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DFAE846-6236-988B-7230-E62014AF4C20}|student system\\student system.csproj|solutionrelative:student system\\modals\\resource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DFAE846-6236-988B-7230-E62014AF4C20}|student system\\student system.csproj|d:\\task-data-annotation-fluent-api\\student system\\student system\\student system\\modals\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DFAE846-6236-988B-7230-E62014AF4C20}|student system\\student system.csproj|solutionrelative:student system\\modals\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "applicationDbcontext .cs",
+              "DocumentMoniker": "D:\\task-data-annotation-fluent-api\\student system\\student system\\student system\\data\\applicationDbcontext .cs",
+              "RelativeDocumentMoniker": "student system\\data\\applicationDbcontext .cs",
+              "ToolTip": "D:\\task-data-annotation-fluent-api\\student system\\student system\\student system\\data\\applicationDbcontext .cs",
+              "RelativeToolTip": "student system\\data\\applicationDbcontext .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T01:48:42.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentCourse.cs",
+              "DocumentMoniker": "D:\\task-data-annotation-fluent-api\\student system\\student system\\student system\\modals\\StudentCourse.cs",
+              "RelativeDocumentMoniker": "student system\\modals\\StudentCourse.cs",
+              "ToolTip": "D:\\task-data-annotation-fluent-api\\student system\\student system\\student system\\modals\\StudentCourse.cs",
+              "RelativeToolTip": "student system\\modals\\StudentCourse.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:00:27.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Homework.cs",
+              "DocumentMoniker": "D:\\task-data-annotation-fluent-api\\student system\\student system\\student system\\modals\\Homework.cs",
+              "RelativeDocumentMoniker": "student system\\modals\\Homework.cs",
+              "ToolTip": "D:\\task-data-annotation-fluent-api\\student system\\student system\\student system\\modals\\Homework.cs",
+              "RelativeToolTip": "student system\\modals\\Homework.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAgwAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T22:37:42.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Resource.cs",
+              "DocumentMoniker": "D:\\task-data-annotation-fluent-api\\student system\\student system\\student system\\modals\\Resource.cs",
+              "RelativeDocumentMoniker": "student system\\modals\\Resource.cs",
+              "ToolTip": "D:\\task-data-annotation-fluent-api\\student system\\student system\\student system\\modals\\Resource.cs",
+              "RelativeToolTip": "student system\\modals\\Resource.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAkwA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T21:02:14.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "course.cs",
+              "DocumentMoniker": "D:\\task-data-annotation-fluent-api\\student system\\student system\\student system\\modals\\course.cs",
+              "RelativeDocumentMoniker": "student system\\modals\\course.cs",
+              "ToolTip": "D:\\task-data-annotation-fluent-api\\student system\\student system\\student system\\modals\\course.cs",
+              "RelativeToolTip": "student system\\modals\\course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T20:41:05.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "students.cs",
+              "DocumentMoniker": "D:\\task-data-annotation-fluent-api\\student system\\student system\\student system\\modals\\students.cs",
+              "RelativeDocumentMoniker": "student system\\modals\\students.cs",
+              "ToolTip": "D:\\task-data-annotation-fluent-api\\student system\\student system\\student system\\modals\\students.cs",
+              "RelativeToolTip": "student system\\modals\\students.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T20:00:46.081Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
